@@ -6,11 +6,9 @@ It registers one example ability, `MYADDON_SPARK`.
 ## Use this template
 
 1. Click **Use this template** on GitHub, or clone the repository.
-2. Rename the project:
-   - `rootProject.name` in `settings.gradle.kts`
-   - `group` in `build.gradle.kts`
-   - the `com.example.myaddon` package folder and `MyAddon` class
-   - `name` and `main` in `src/main/resources/plugin.yml`
+2. Rename the project by running `python3 renameProject.py` (Python 3.9 or later) and entering your
+   addon's name and group. It updates the Gradle project, `plugin.yml`, the package, the main class and the
+   ability ID prefix.
 3. Set the CaveCrawlers version in `build.gradle.kts` to the release on your server
    (see [JitPack](https://jitpack.io/#lidanthedev/CaveCrawlers)).
 
