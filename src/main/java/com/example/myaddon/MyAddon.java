@@ -10,7 +10,7 @@ import org.bukkit.plugin.java.JavaPlugin;
 public final class MyAddon extends JavaPlugin {
     @Override
     public void onEnable() {
-        CaveCrawlers.getAPI().getAbilityAPI().registerAbility("SPARK", // the ID you pass to /cc item edit ability
+        CaveCrawlers.getAPI().getAbilityAPI().registerAbility("MYADDON_SPARK",
                 new ClickAbility("Spark", "Create a burst of particles", 10, 1000) {
                     @Override
                     protected boolean useAbility(PlayerEvent event) {
