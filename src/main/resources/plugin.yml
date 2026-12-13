@@ -1,0 +1,6 @@
+name: MyAddon
+version: '${version}'
+main: com.example.myaddon.MyAddon
+api-version: '1.21'
+depend:
+  - CaveCrawlers
