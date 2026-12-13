@@ -1,7 +1,7 @@
 # CaveCrawlers Addon Template
 
 A starter Paper plugin that extends [CaveCrawlers](https://github.com/lidanthedev/CaveCrawlers).
-It registers one example ability, `MYADDON_SPARK`.
+It registers one example ability, `SPARK`.
 
 ## Use this template
 
@@ -27,7 +27,7 @@ CaveCrawlers and its required plugins, then restart.
 
 ```text
 /cc item create SPARK_WAND BLAZE_ROD
-/cc item edit ability MYADDON_SPARK
+/cc item edit ability SPARK
 ```
 
 Hold the wand and right-click.
